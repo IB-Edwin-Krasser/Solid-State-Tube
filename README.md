@@ -19,7 +19,7 @@ Solid State Tube mit einer Anwendung im "Winzigen Schrecken"-Stil (irgendwie äh
     * This hardware design is released under the CERN-OHL-W v2 license with the following additional restriction:
     * Commercial use, production, sale, or incorporation into commercial products is explicitly prohibited without prior written permission from the author.
     * Contact Edwin Krasser for commercial licensing.
-    * Schematic and Board files (.brd) are provided for non-commercial use.
+    * Schematic (.sch) and Board files (.brd) are provided for non-commercial use.
 
 * Edwin Krasser, Ingenieurbüro für Elektrotechnik, Schwerpunkt F&E Elektronik.
 * ib.ekrasser@gmail.com
