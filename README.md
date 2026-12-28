@@ -2,8 +2,6 @@
 Solid State Tube mit einer Anwendung im "Winzigen Schrecken"-Stil (irgendwie ähnlich einem Tiny Terror).
 
 <img width="1000" height="606" alt="1_amp" src="https://github.com/user-attachments/assets/3edd0b72-8436-4d79-b7ad-f729bdffa021" />
-<img width="500" height="300" alt="5_module1" src="https://github.com/user-attachments/assets/a7a5996d-636e-47c0-b281-b34afe861143" />
-<img width="500" height="300" alt="5_module2" src="https://github.com/user-attachments/assets/b980e801-675d-4429-8d59-6b736b29f11f" />
 
 * beschreibung.pdf: Beschreibung der analogen Rechenschaltung mit dem ^1.5-Verhalten einer Elektronenröhre.
 
@@ -29,3 +27,5 @@ Solid State Tube mit einer Anwendung im "Winzigen Schrecken"-Stil (irgendwie äh
 * www.ib-ekrasser.at/virtube
 
 <img width="1000" height="841" alt="4_inner1" src="https://github.com/user-attachments/assets/db2286a0-cb91-486c-93c3-76b556e3971c" />
+<img width="500" height="300" alt="5_module1" src="https://github.com/user-attachments/assets/a7a5996d-636e-47c0-b281-b34afe861143" />
+<img width="500" height="300" alt="5_module2" src="https://github.com/user-attachments/assets/b980e801-675d-4429-8d59-6b736b29f11f" />
