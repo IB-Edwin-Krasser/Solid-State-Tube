@@ -3,9 +3,9 @@ Solid State Tube mit einer Anwendung im "Winzigen Schrecken"-Stil (irgendwie äh
 
 <img width="1000" height="606" alt="1_amp" src="https://github.com/user-attachments/assets/3edd0b72-8436-4d79-b7ad-f729bdffa021" />
 
-* beschreibung.pdf: Beschreibung der analogen Rechenschaltung mit dem ^1.5-Verhalten einer Elektronenröhre.
-
 * ltspice: Verzeichnis mit den Simulationsdateien. Solid State Tubes mit Skalierungsfaktor 20, "Winziger Schrecken"-Stil.
+
+* beschreibung.pdf: Beschreibung der analogen Rechenschaltung mit dem ^1.5-Verhalten einer Elektronenröhre.
 
 * sst.pdf: Solid State Tube, Schaltplan, Spannungs-Skalierung Faktor 20.
 * sst.sch: Solid State Tube, Eagle Schaltplan, Bestückoptionen für 12AX7 oder 6L6.
